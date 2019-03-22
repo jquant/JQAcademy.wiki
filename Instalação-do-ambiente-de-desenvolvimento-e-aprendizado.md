@@ -4,8 +4,7 @@ Este tutorial tem o objetivo de guiá-lo passo-a-passo para instalar tudo que fo
 
 Obviamente, é possível que você utilize alguma ferramenta online como o Google Colab, caso não queria instalar nada localmente na sua máquina. Neste caso, este tutorial não é para você.
 
-Se estiver vendo este documento fora do nosso grupo de Slack, junte-se a nós!
-[Clique aqui para ingressar na comunidade slack da J!Quant Academy.](https://bit.ly/Jqaslack)
+Se estiver vendo este documento fora do [nosso grupo de Slack J!Quant Academy](https://bit.ly/Jqaslack), junte-se a nós!
 
 ## 1 - Instalar o Anaconda
 - Vá até o [site do Anaconda](https://www.anaconda.com/distribution/)
