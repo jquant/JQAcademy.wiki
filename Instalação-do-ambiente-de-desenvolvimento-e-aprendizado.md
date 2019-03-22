@@ -80,6 +80,8 @@ Para iniciar, digite:
 jupyter notebook
 ```
 
+![Jupyter](https://github.com/jquant/JQAcademy/tree/pilot/Images/Jupyter.PNG | width=48)
+
 Uma tela do seu navegador deve se abrir com um explorador de arquivos. É recomendado criar uma pasta para seus projetos para manter seus códigos organizados, neste caso você pode tanto navegar:
 - pelo explorador de arquivos aberto em seu *browser* e criar a pasta no local desejado,
 - pelo prompt de comando usando o comando **cd** seguido do caminho para o local desejado ou com o **ls** para o MAC, e então abrir o Jupyter nesse local digitando **jupyter notebook**.
