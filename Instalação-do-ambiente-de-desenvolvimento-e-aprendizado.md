@@ -16,7 +16,8 @@ Se estiver vendo este documento fora do [nosso grupo de Slack J!Quant Academy](h
 
 - Uma vez que o anaconda esteja instalado, abra o seu "Command Prompt" ou "Terminal" se você estiver em ambiente macOS/linux
 - digite: **python** e pressione enter
-  - você deverá ler algo como: Python 3.7 |Anaconda custom (64-bit) ....
+  - você deverá ler algo como: 
+> Python 3.7 |Anaconda custom (64-bit) ....
   - isso significa que deu tudo certo na instalação.
   - digite **quit()** e pressione enter para sair do ambiente python e voltar ao prompt/terminal.
 
