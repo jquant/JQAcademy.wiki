@@ -88,7 +88,7 @@ Agora, você pode criar um novo "notebook", selecionando *New* e a opção *Pyth
 
 Neste momento podemos dizer que o seu ambiente básico está configurado corretamente, e você está pronto para começar!
 
-Até o próximo tutorial!]
+Até o próximo tutorial!
 
 -Dionísio
 :sunglasses:
