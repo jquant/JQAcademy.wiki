@@ -1,4 +1,4 @@
-## Ambiente Python para Data Science em sua máquina local!
+# Ambiente Python para Data Science em sua máquina local!
 
 Este tutorial tem o objetivo de guiá-lo passo-a-passo para instalar tudo que for necessário para rodar a maior parte dos projetos e estudos de ciência de dados.
 
