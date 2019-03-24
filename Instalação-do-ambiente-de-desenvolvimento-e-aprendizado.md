@@ -74,7 +74,7 @@ pip install fbprophet
 ```
 
 ## 4 - Acessar o Jupyter Notebook
-Agora é a hora de inicializar o Jupyter Notebook - que é uma interface de progamação amigável para quem está aprendendo e testando, e que possui a facilidade de rodar dentro do seu Google Chrome (ou outro browser que você utilize)
+Agora é a hora de inicializar o Jupyter Notebook - que é uma interface de progamação amigável para quem está aprendendo ou para prototipagem, e que também possui a facilidade de rodar dentro do seu Google Chrome (ou outro browser que você utilize)
 
 Para iniciar, digite:
 ```
