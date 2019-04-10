@@ -1,5 +1,3 @@
-# Ambiente Python para Data Science em sua máquina local!
-
 Este tutorial tem o objetivo de guiá-lo passo-a-passo para instalar tudo que for necessário para rodar a maior parte dos projetos e estudos de ciência de dados.
 
 Obviamente, é possível que você utilize alguma ferramenta online como o Google Colab, caso não queria instalar nada localmente na sua máquina. Neste caso, este tutorial não é para você.
