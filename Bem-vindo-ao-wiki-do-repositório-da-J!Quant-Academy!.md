@@ -1,5 +1,3 @@
-# Bem-vindo ao wiki do repositório da J!Quant Academy!
-
 Aqui nós armazenamos todos os arquivos mais importantes para a sua formação como cientista de dados.
 
 Ao longo do tempo vamos disponibilizando textos e códigos que acreditamos serem os mais essenciais para quem está começando agora e quer aprender mais sobre *Data Science*.
